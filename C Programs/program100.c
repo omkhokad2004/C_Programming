@@ -1,0 +1,31 @@
+
+#include<stdio.h>
+#include<stdlib.h>
+void Displayfactor(int iNo)
+{ 
+    int iCnt =0;
+
+    printf("factors of %d are: \n",iNo);
+
+     for(iCnt=1;iCnt < iNo;iCnt++)
+   {   
+      if((iNo % iCnt)==0)
+      {
+        printf("%d\n",iCnt);
+      }
+   }
+
+}
+int main()
+{
+    int iValue=0;
+    int iCnt =0;
+    printf("Enter number: \n");
+    scanf("%d",&iValue);
+     
+    Displayfactor(iValue);
+  
+    return EXIT_SUCCESS;
+}
+
+// Time complexity: O(N)
