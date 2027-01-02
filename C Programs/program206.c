@@ -1,0 +1,19 @@
+/*
+    Input:4
+    Output:1 a 2 b 3 c 4 d 5
+*/
+
+#include<stdio.h>
+#include<stdlib.h>
+          
+int main()
+{ 
+  int iCnt=0;
+
+  for(iCnt=1;iCnt<=4;iCnt++)
+  {
+    printf("*\t");
+  }
+   printf("\n");
+    return EXIT_SUCCESS;
+}
